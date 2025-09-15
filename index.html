@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+   body {
+      background-color: hsl(30, 38%, 92%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: hsl(0, 0%, 100%);
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .picture {
+      border-radius: 10px 0 0 10px;
+
+    }
+
+    .cart {
+      background-color: hsl(158, 36%, 37%);
+      display: flex;
+      align-content: center;
+      justify-content: center;
+      padding: 10px;
+      border-radius: 5px;
+      margin: 2px;
+      margin-left: 10px;
+      margin-bottom: 10px;
+      width: 80%;
+    }
+
+    .perf {
+      padding: 20px;
+    }
+    .price {
+      display: flex;
+      justify-content: flex-start;
+      padding: 5px;
+      border-radius: 20px;
+      margin: 5px;
+      margin-top: 5px;
+
+
+    }
+    .button {
+      color: white;
+      font-family: Montserrat;
+      margin-left: 10px;
+      font-size: 15px;
+    }
+
+    .green-price {
+      color: hsl(158, 36%, 37%);
+      font-family: Fraunces;
+    }
+
+    p {
+      color: hsl(228, 12%, 48%);
+      font-family: Montserrat;
+      font-size: 15px;
+    }
+
+    .cart:hover {
+      background-color: hsl(158, 42%, 18%);
+
+    }
+    h1 {
+      font-family: Fraunces;
+    }
+    pre {
+      color: hsl(228, 12%, 48%);
+      font-family: Montserrat;
+      font-size: 15px;
+    }
+
+    .cross {
+      margin-left: 20px;
+      margin-top: 25px;
+    }
+    </style>
+    </head>
+    <body>
+  <div class="container">
+    <img class="picture" src="images/image-product-desktop.jpg" aLT="PERFUME" width="315px">
+    <div class="perf">
+      <pre>P E R F U M E</pre>
+
+      <h1>Gabrielle<br> Essence Eau <br>De Parfum</h1>
+
+      <p>A floral, solar and voluptuous <br>interpretation composed by<br> Olivier Polge,
+        Perfumer-Creator<br> for the House of CHANEL.</p>
+      <div class="price">
+        <h2 class="green-price">$149.99</h2>
+        <p class="cross"><del>$169.99</del></p>
+      </div>
+      <div class="cart"><img src="images/icon-cart.svg" alt="cart">
+        <botton class="button"><b>Add to Cart</b></button>
+      </div>
+    </div>
+  </div>  
+</body>
+</html>
